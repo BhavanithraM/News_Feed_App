@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">NewsFeedApp</string>
+    <string name="title">Latest News</string>
+
+    <string-array name="news_list">
+        <item>India launches new satellite successfully</item>
+        <item>AI is transforming education sector</item>
+        <item>Tech companies hiring freshers in 2026</item>
+        <item>New smartphone with AI features released</item>
+        <item>Cricket team wins international series</item>
+    </string-array>
+</resources>
